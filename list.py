@@ -7,7 +7,7 @@ print(item[1])
 
 print("flks " + item[-2])
 
-item.sort()
+#item.sort()
 x = sorted(item)
 print(x)
 
